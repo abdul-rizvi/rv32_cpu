@@ -1,0 +1,8 @@
+build/
+obj_dir/
+*.vvp
+*.vcd
+*.fst
+*.elf
+*.bin
+*.hex
